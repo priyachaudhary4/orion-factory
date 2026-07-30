@@ -1,0 +1,13 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+node_modules/
+build/
+dist/
+*.db
+*.log
+.DS_Store
+.vscode/
+.mcp.json
